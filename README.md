@@ -4,7 +4,7 @@
 
 ![Grinder — Ol' Rusty grinding pigeons over Catville](screenshots/hero.png)
 
-**[▶ Play in your browser](https://kybamboo.github.io/Grinder/Grinder.html)**, or download [`Grinder.html`](Grinder.html) and open it. One file: no install, no server, no build step.
+**[▶ Play in your browser](https://kybamboo.github.io/Grinder/)**, or download [`index.html`](index.html) and open it (rename it if you like, for example to `Grinder.html`). One file: no install, no server, no build step.
 
 ## The story
 
@@ -79,7 +79,7 @@ Progress saves in your browser. **Settings → Save code** gives you a code to c
 
 ## One file
 
-The whole game is [`Grinder.html`](Grinder.html). Inside it, in order: the page and menus, the game data (planes, upgrades, birds, missions and the story script), the art (every cat, bird, plane, town and story scene, drawn in code), and the engine (flying, grinding, guns, bosses, HUD, hangar, sound and saving).
+The whole game is [`index.html`](index.html). Inside it, in order: the page and menus, the game data (planes, upgrades, birds, missions and the story script), the art (every cat, bird, plane, town and story scene, drawn in code), and the engine (flying, grinding, guns, bosses, HUD, hangar, sound and saving).
 
 ## License
 
