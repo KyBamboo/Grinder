@@ -4,7 +4,7 @@
 
 ![Grinder — Ol' Rusty grinding pigeons over Catville](screenshots/hero.png)
 
-**[▶ Play in your browser](https://kybamboo.github.io/Grinder/)**, or download [`index.html`](index.html) and open it (rename it if you like, for example to `Grinder.html`). One file: no install, no server, no build step.
+**[▶ Play in your browser](https://kybamboo.github.io/Grinder/)**, or download [`index.html`](index.html) and open it. One file: no install, no server, no build step.
 
 ## The story
 
